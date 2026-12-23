@@ -65,10 +65,13 @@ O jogo mostra de onde veio cada ponto, para você entender a jogada e tentar uma
 |:--|--:|:--|:--|
 | ♟ Peão | 10 | 1 casa à frente, captura na diagonal | Força em sequência |
 | ♞ Cavalo | 25 | Em L, salta peças | Capturas consecutivas |
+| ♝ Bispo | 20 | Diagonais | Capturas na diagonal |
 | ♜ Torre | 30 | Linhas e colunas | Capturas no mesmo eixo |
 | ♚ Rei | 40 | 1 casa em qualquer direção | Fortalece quem está ao lado |
 
-O bispo (20) e a rainha (50) também estão nos planos. Todos os valores são iniciais e vão mudar com os testes.
+Você começa com 4 peões, 1 cavalo, 1 bispo, 1 torre e 1 rei, todos no tabuleiro. Um peão que chega à última linha ganha um bônus e volta à linha inicial.
+
+A rainha (50) fica para depois do lançamento. Todos os valores são iniciais e vão mudar com os testes.
 
 ## 🗺️ Roadmap
 

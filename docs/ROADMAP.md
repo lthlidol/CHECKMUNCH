@@ -4,9 +4,18 @@ Plano baseado na Documentação Técnica e de Produção v0.1.
 
 **Legenda:** 🟢 mais fácil · 🔴 mais difícil · 🟡 precisa da decisão ou aprovação do dono do projeto
 
+- [Decisões aprovadas](#decisões-aprovadas)
 - [Decisões pendentes](#decisões-pendentes)
 - [Fases](#fases)
 - [Triagem das ideias](#triagem-das-ideias)
+
+## Decisões aprovadas
+
+| # | Decisão |
+|:-:|:--|
+| D1 | O bispo entra no MVP. |
+| D2 | O peão que chega à última linha ganha um bônus e volta à linha inicial. |
+| D3 | O exército inteiro começa no tabuleiro: 4 peões, 1 cavalo, 1 bispo, 1 torre e 1 rei. |
 
 ## Decisões pendentes
 
@@ -14,13 +23,11 @@ Nada nesta tabela está decidido. A coluna "Recomendação" é uma proposta.
 
 | # | Pergunta | Recomendação | Até |
 |:-:|:--|:--|:-:|
-| D1 | O bispo entra no MVP? O documento o põe no exército inicial, mas não na lista de peças. | Sim. Ele usa quase o mesmo código da torre. | Fase 1 |
-| D2 | O que acontece com o peão na última linha? | Ganha um bônus e volta à linha inicial. Sem isso, ele trava. | Fase 1 |
-| D3 | O exército inteiro começa no tabuleiro ou há uma "mão" de peças? | Exército inteiro. A mão seria um segundo sistema para equilibrar. | Fase 1 |
 | D4 | Movimento sem captura vale pontos? | Não. Ele pode preparar um combo para a próxima captura. | Fase 2 |
 | D5 | Multiplicadores somam ou multiplicam entre si? | Somam os acréscimos: ×2 e ×3 viram ×4, não ×6. | Fase 2 |
 | D6 | A ordem dos modificadores importa? | Não no MVP. Veja o [problema 1](#problemas-encontrados-no-documento). | Fase 2 |
 | D7 | Por que continuar ou parar depois de bater a meta? | Parar converte a energia restante em moedas. | Fase 2 |
+| D17 | Com o bispo aprovado, a Caçada Diagonal entra no MVP? O documento a deixava para quando o bispo chegasse. | Sim, como sexto combo. | Fase 2 |
 | D8 | Quantos fantasmas aparecem, e eles são repostos? | Começar com 6 e repor até haver pelo menos 4. | Fase 3 |
 | D9 | **O protótipo é divertido?** | Só o teste responde. Se não for, voltamos às Fases 2 e 3. | Fim da Fase 3 |
 | D10 | Fantasmas capturam peças? | Um tipo só bloqueia. O outro captura e avisa um turno antes. | Fase 4 |
@@ -46,8 +53,9 @@ Nada nesta tabela está decidido. A coluna "Recomendação" é uma proposta.
 
 - 🟢 Tabuleiro 8×8 e movimentos do cavalo e do rei.
 - 🟢 Peças definidas em arquivos `.tres`.
-- 🔴 Bloqueios da torre, bordas e captura diagonal do peão, tudo com testes.
-- 🟡 D1, D2 e D3.
+- 🟢 Retorno do peão à linha inicial.
+- 🔴 Bloqueios da torre e do bispo, bordas e captura diagonal do peão, tudo com testes.
+- 🟡 Nada pendente: D1, D2 e D3 foram aprovadas.
 
 **Pronto quando:** todos os movimentos passam nos testes, sem interface.
 
@@ -55,9 +63,9 @@ Nada nesta tabela está decidido. A coluna "Recomendação" é uma proposta.
 
 - 🟢 Energia, meta e encerramento antecipado.
 - 🟢 Fórmula `(base + bônus) × multiplicador`.
-- 🔴 Detecção de 5 combos a partir do histórico de jogadas.
+- 🔴 Detecção de 5 combos (ou 6, conforme a D17) a partir do histórico de jogadas.
 - 🔴 Registro da origem de cada ponto.
-- 🟡 D4, D5, D6 e D7.
+- 🟡 D4, D5, D6, D7 e D17.
 
 **Pronto quando:** o exemplo do cavalo resulta em 150 e cada combo tem um teste.
 
